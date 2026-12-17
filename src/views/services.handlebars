@@ -1,0 +1,12 @@
+<h1>Servicios</h1>
+<p class="muted">Todos los servicios, disponibles o no. La lista se actualiza sola cuando se crea, modifica o elimina un servicio.</p>
+
+<section id="services-list" class="grid">
+  {{#each services}}
+    {{> serviceCard this}}
+  {{else}}
+    <p class="empty">Todavía no hay servicios.</p>
+  {{/each}}
+</section>
+
+<script defer src="/js/services.js"></script>
